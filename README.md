@@ -1,94 +1,92 @@
-# 加里奥 · 奶糖打字机
+# 桌宠输入法 · Windows 搜狗拼音
 
-给 Windows 版搜狗拼音加一只会陪你打字的银灰虎斑猫。输入拼音时，加里奥在状态栏里踩奶，候选框里的小猫会伸展飞机耳。点一下今日字数，就能翻看最近七天的打字日记。
+选一只陪你打字的小猫。**每个角色单独下载，无需登录 GitHub。** 请先安装 Windows 版搜狗拼音。包内包含对应的皮肤、联动程序和使用说明。
 
-**[下载 Windows 安装包 · v3.6.3（ZIP，3.39 MiB）](https://github.com/Minarisaki/galio-sogou-downloads/releases/download/v3.6.3/Galio-Sogou-3.6.3-Windows.zip)**　[更新说明](https://github.com/Minarisaki/galio-sogou-downloads/releases/tag/v3.6.3)　[历史版本](https://github.com/Minarisaki/galio-sogou-downloads/releases)
+| 加里奥 · 奶糖打字机 | 虎虎 · 蝴蝶结 |
+| :---: | :---: |
+| <img src="docs/panel.png" width="162" alt="红领结的银灰虎斑猫加里奥趴在奶糖色键盘前"> | <img src="docs/huhu-panel.png" width="162" alt="戴粉色双蝴蝶结的折耳猫虎虎在杏色键盘上踩奶"> |
+| **[下载加里奥 3.6.4 · Windows ZIP](https://github.com/Minarisaki/galio-sogou-downloads/releases/download/windows-2026.12.29/Galio-Sogou-Windows.zip)** | **[下载虎虎 1.0.0 · Windows ZIP](https://github.com/Minarisaki/galio-sogou-downloads/releases/download/windows-2026.12.29/Huhu-Sogou-Windows.zip)** |
+| 11.00 MiB · 解压后运行 `GalioSetup.exe` | 6.23 MiB · 解压后运行 `HuhuSetup.exe` |
+| 点一下就招手，双击会跳起来 | 点一下不让摸，双击还要装作没吓到 |
 
-无需登录 GitHub 即可下载。请先安装 **Windows 版搜狗拼音**。压缩包包含皮肤、桌宠联动程序和使用说明，已在搜狗拼音 16.6.0.4777 上测试。
+[本次更新与校验值](https://github.com/Minarisaki/galio-sogou-downloads/releases/tag/windows-2026.12.29) · [历史版本](https://github.com/Minarisaki/galio-sogou-downloads/releases) · [反馈问题](https://github.com/Minarisaki/galio-sogou-downloads/issues)
 
-## 效果预览
+## 安装与切换
 
-<p align="center">
-  <img src="docs/panel.png" width="195" alt="加里奥戴着红领结，趴在奶糖色状态栏的键盘上，顶部显示示例字数">
-</p>
-<p align="center">
-  <img src="docs/candidate.gif" width="600" alt="输入加里奥的拼音时，候选框左侧的小猫伸展飞机耳，头顶冒出 Galio OK! 气泡">
-</p>
+1. **选一个角色**，下载上表对应的 ZIP，完整解压。GitHub 的「Code → Download ZIP」和「Source code」都不包含安装器。
+2. 如有小猫正在运行，先右键小猫或通知区域图标，选择退出。打开解压后的 `GalioSetup.exe` 或 `HuhuSetup.exe`。
+3. 按需勾选「登录 Windows 后自动启动」，点击「安装并启动」。如搜狗询问是否应用皮肤，选择应用。
+4. 点进输入框，切到搜狗中文输入，显示搜狗状态栏。推荐横排双行候选框。输入 `jialiao` 或 `huhu`，停留两秒再选字。
 
-## 安装与升级
+**两只都喜欢？** 可以分别安装。切换时先退出当前小猫，再从开始菜单打开「加里奥奶糖打字机」或「虎虎的蝴蝶结」。建议只给常用角色勾选登录启动。安装仅对当前 Windows 用户生效，不更改系统默认输入法。
 
-1. 如果旧版正在运行，右键小猫或通知区域里的小猫图标，选择 **退出加里奥**。
-2. 下载并完整解压 ZIP，双击 `GalioSetup.exe`。
-3. 按需勾选 **登录 Windows 后自动启动**，点击 **安装并启动**。如搜狗询问是否应用皮肤，选择应用。
-4. 点进输入框，切换到搜狗中文输入并显示状态栏。连续输入 `jialiao`，先别选字，就能看到小猫踩奶和飞机耳动画。
+> 这是配合 Windows 搜狗拼音使用的皮肤和桌宠程序。当前测试环境为搜狗拼音 16.6.0.4777。不同版本、显示缩放或候选排列可能影响对齐。安装器未做商业代码签名，请遵守设备的安全策略。
 
-以后可以在开始菜单搜索 **加里奥奶糖打字机**。安装程序仅为当前用户安装，不会更改默认输入法。
+## 打字时的小动作
 
-> 安装程序未做商业代码签名。如果系统或单位策略限制运行，请保留现有安全设置。
+**加里奥** 在你敲字时踩奶，候选框里的飞机耳配着「Galio OK!」。3.6.4 新增了右键点播「垂耳朵」，皮肤仍为配套的 3.6.3。
 
-<details>
-<summary>校验下载文件（可选）</summary>
+<img src="docs/candidate.gif" width="560" alt="加里奥候选框演示，左侧小猫伸展飞机耳，候选词右侧有翻页箭头">
 
-在 ZIP 所在文件夹打开 PowerShell，执行以下命令。
+**虎虎** 戴着粉色蝴蝶结，候选框里会悄悄抬眼张望。看见「I’m Huhu~」时，主面板上的她还在踩奶。
 
-```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath .\Galio-Sogou-3.6.3-Windows.zip
-```
+<img src="docs/huhu-candidate.gif" width="560" alt="虎虎候选框演示，左侧显示 I’m Huhu~ 气泡和悄悄张望的小猫">
 
-v3.6.3 的 SHA-256 应为 `C16F98DD2339FA76784B167F0CA34F8C5CBC32473D95A54107019FA9DF1A8323`。如果不一致，请勿运行，重新从上方链接下载。
+| 操作 | 加里奥 | 虎虎 |
+| --- | --- | --- |
+| 平时 | 趴一会 | 眯眼看 |
+| 左右拖动 | 向左跑、向右跑 | 向左挪、向右挪 |
+| 单击、双击 | 打招呼、跳一跳 | 不给摸、没吓到 |
+| 打拼音 | 工作中 | 工作中 |
+| 键鼠空闲 5 分钟 | 垂耳朵 | 悄咪咪，用尾巴遮脸 |
+| 停笔后交替出现 | 想一想、看一看 | 洗脸脸、揣手手 |
+| 候选框专属动画 | 飞机耳 | 谁偷看了 |
 
-</details>
-
-## 和加里奥互动
-
-| 操作 | 效果 |
-| --- | --- |
-| 单击 / 双击小猫 | 打招呼 / 跳一跳 |
-| 按住小猫、标题或小键盘拖动 | 小猫跟着跑，整个面板一起移动，松手后记住位置 |
-| 右键小猫 | 选择动作、开关候选框动画，或重新对齐面板 |
-| 输入拼音 | 小猫交替踩奶，候选框显示飞机耳和「Galio OK!」气泡 |
-| 停止打字 | 小猫交替「想一想」和「看一看」 |
-| 鼠标和键盘连续 5 分钟无操作 | 小猫垂下耳朵，恢复操作后抬头 |
-| 单击今日字数 | 查看近七天的打字日记 |
-| 点击底栏右数第二个红色小衣服 | 打开搜狗皮肤中心 |
-
-## 字数与隐私
-
-- **≈** 表示临时估算。搜狗写入统计前，加里奥根据光标和候选框的位置变化估算字数。搜狗更新后会自动校准，约一分钟仍未确认的估算会清除。
-- 日记只保存日期和搜狗确认的字数。**—** 表示尚无记录，**0** 表示搜狗确认当天为零字。
-- 加里奥联动程序不保存输入内容、按键、候选词或剪贴板内容，也不上传打字日记。
-
-| 本机位置 | 用途 |
-| --- | --- |
-| `%LOCALAPPDATA%\Programs\GalioSogou` | 程序和配套皮肤 |
-| `%LOCALAPPDATA%\Galio\每日字数.csv` | 每日确认字数 |
-| `%LOCALAPPDATA%\Galio\panel-position.txt` | 面板最后一次停留的位置 |
+右键可以点播九个主面板动作，也可以单独关闭候选框动画。单击顶部字数打开近七天的打字日记。按住小猫、标题或键盘拖动，松手后记住位置。
 
 ## 常见问题
 
-### 只看到「陪你打字」，小猫不会动怎么办？
+**只看见静态小猫，或者找不到面板？**
 
-这是皮肤自带的静态画面。从开始菜单启动 **加里奥奶糖打字机**。如果连面板也看不到，请切到搜狗拼音、显示状态栏，并在通知区域右键小猫，选择 **启用加里奥皮肤**。
+请确认正在使用搜狗拼音，已显示状态栏，并且从开始菜单启动了对应角色。右键通知区域里的小猫，选择「启用加里奥皮肤」或「启用虎虎皮肤」。位置不对时选择「重新对齐输入法」。
 
-### 怎样换回其他皮肤？
+**如何换回其他皮肤？**
 
-点击红色小衣服选择皮肤，加里奥会自动收起。若想切回旧版加里奥或 LOOPY，先右键小猫，取消勾选 **防止切回旧版或 LOOPY**。该选项仅在本次运行中生效。
+点击底栏右数第二个小衣服打开搜狗皮肤中心，换肤后桌宠会收起。如果想用旧版角色皮肤，先右键取消「防止切回旧版」。加里奥的旧版保护还包含 LOOPY，虎虎只识别自己的旧版。
 
-### 面板位置不合适，或者候选框动画错位怎么办？
+**如何升级或关闭自启？**
 
-右键小猫选择 **重新对齐输入法**，再拖到合适的位置。如果只有候选框动画错位，取消勾选 **候选框飞机耳动画** 即可保留静态插画和原生翻页按钮。
+先退出对应角色，再运行该角色的安装器。加里奥支持从此前发布的 3.6.3 升级。取消勾选「登录 Windows 后自动启动」再安装，本次仍会启动，下次登录不再自动启动。
 
-### 如何取消自动启动？
+## 字数与本机数据
 
-退出加里奥，重新运行同版安装程序，取消勾选 **登录 Windows 后自动启动**，再点击 **安装并启动**。这次仍会打开小猫，下次登录时不再自动启动。
+`≈` 表示根据光标和候选框位置变化给出的临时估算。搜狗更新统计后自动校准，约一分钟未确认的估算会清除。`—` 表示暂无记录。两个角色读取同一份搜狗当日统计，各自保存日期和已确认的字数。桌宠不记录输入内容、按键、候选词或剪贴板内容，也不上传日记。
 
-## 卸载
+| 角色 | 安装位置 | 日记与面板位置 | 登录任务 |
+| --- | --- | --- | --- |
+| 加里奥 | `%LOCALAPPDATA%\Programs\GalioSogou` | `%LOCALAPPDATA%\Galio` | `GalioSogou-Login` |
+| 虎虎 | `%LOCALAPPDATA%\Programs\HuhuSogou` | `%LOCALAPPDATA%\Huhu` | `HuhuSogou-Login` |
 
-1. 退出加里奥，在搜狗皮肤中心切换到另一款皮肤。
-2. 在任务计划程序中删除 `GalioSogou-Login`（如有）。按 `Win + R` 分别打开 `shell:startup` 和 `shell:programs`，删除其中的 **加里奥奶糖打字机** 快捷方式（如有）。
-3. 从安装目录移除 `Galio.exe` 和配套的 `.ssf` 文件。搜狗皮肤中心内的副本可按需移除。
-4. 打字日记和位置记录可以保留。若要一并移除，请先备份需要的记录，再删除上表中对应的两个数据文件。
+<details>
+<summary>校验下载的 ZIP</summary>
 
-## 问题反馈
+在 ZIP 所在文件夹打开 PowerShell，执行对应角色的命令，并与[这一版发布说明](https://github.com/Minarisaki/galio-sogou-downloads/releases/tag/windows-2026.12.29)中的 SHA-256 对照。若不一致，请重新下载。
 
-欢迎在 [GitHub Issues](https://github.com/Minarisaki/galio-sogou-downloads/issues) 提交问题。请附上 Windows 版本、搜狗拼音版本、屏幕缩放比例和复现步骤。截图前请遮住私人文字、候选词和账号信息。
+```powershell
+Get-FileHash -Algorithm SHA256 -LiteralPath .\Galio-Sogou-Windows.zip
+Get-FileHash -Algorithm SHA256 -LiteralPath .\Huhu-Sogou-Windows.zip
+```
+
+</details>
+
+<details>
+<summary>卸载单个角色</summary>
+
+1. 退出该角色并换回其他搜狗皮肤。
+2. 在任务计划程序中移除上表中对应的登录任务（如有）。按 `Win + R` 分别打开 `shell:startup` 和 `shell:programs`，移除该角色的快捷方式。
+3. 在对应安装位置移除该角色的 EXE 和配套 SSF。搜狗皮肤中心里的副本可按需移除。
+4. 日记 `每日字数.csv` 和位置 `panel-position.txt` 可保留。清理前请先备份需要的记录。
+
+</details>
+
+反馈时请附角色名、版本、Windows 与搜狗版本、屏幕缩放比例和复现步骤。截图请遮住私人文字、候选词和账号信息。
