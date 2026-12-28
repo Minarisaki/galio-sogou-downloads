@@ -2,7 +2,7 @@
 
 适用于 Windows 版搜狗拼音的皮肤和互动桌宠。小猫会在打字时踩奶，选词时伸展飞机耳。字数日记保存在本机。
 
-**[下载 Windows 安装包 3.5.3](https://github.com/Minarisaki/galio-sogou-downloads/releases/download/v3.5.3/Galio-Sogou-3.5.3-Windows.zip)**
+**[下载 Windows 安装包 3.6.3](https://github.com/Minarisaki/galio-sogou-downloads/releases/download/v3.6.3/Galio-Sogou-3.6.3-Windows.zip)**
 
 ## 安装
 
