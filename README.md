@@ -4,14 +4,14 @@
 
 | 加里奥打字机 | 虎虎打字机 | 饼饼打字机 |
 | :---: | :---: | :---: |
-| <img src="docs/panel.png" width="162" alt="红领结的银灰虎斑猫加里奥趴在奶糖色键盘前"> | <img src="docs/huhu-panel.png" width="162" alt="戴粉色双蝴蝶结的折耳猫虎虎在杏色键盘上踩奶"> | <img src="docs/bingbing-panel.png" width="162" alt="戴黑领结的英短蓝猫饼饼在月光书房里眯眼微笑"> |
-| **[下载加里奥打字机 · Windows ZIP](https://github.com/Minarisaki/galio-sogou-downloads/releases/download/windows-2026.12.29-2/Galio-Sogou-Windows.zip)** | **[下载虎虎打字机 · Windows ZIP](https://github.com/Minarisaki/galio-sogou-downloads/releases/download/windows-2026.12.29-2/Huhu-Sogou-Windows.zip)** | **[下载饼饼打字机 · macOS ZIP](https://github.com/Minarisaki/galio-sogou-downloads/releases/download/bingbing-macos-v1.0.0-beta.1/Bingbing-Sogou-macOS.zip)** |
-| 3.6.5 · 10.99 MiB | 1.0.1 · 6.23 MiB | 1.0.0-beta.1 · 9.01 MiB |
+| <img src="docs/panel.png" width="162" alt="红领结的银灰虎斑猫加里奥趴在奶糖色键盘前"> | <img src="docs/huhu-panel.png" width="162" alt="戴粉色双蝴蝶结的折耳猫虎虎在杏色键盘上踩奶"> | <img src="docs/bingbing-panel.png" width="162" alt="饼饼打字机新版主面板，顶部显示当日估算字数，背景为月光与远山"> |
+| **[下载加里奥打字机 · Windows ZIP](https://github.com/Minarisaki/galio-sogou-downloads/releases/download/windows-2026.12.29-2/Galio-Sogou-Windows.zip)** | **[下载虎虎打字机 · Windows ZIP](https://github.com/Minarisaki/galio-sogou-downloads/releases/download/windows-2026.12.29-2/Huhu-Sogou-Windows.zip)** | **[下载饼饼打字机 · macOS ZIP](https://github.com/Minarisaki/galio-sogou-downloads/releases/download/bingbing-macos-v1.0.0-beta.2/Bingbing-Sogou-macOS.zip)** |
+| 3.6.5 · 10.99 MiB | 1.0.1 · 6.23 MiB | 1.0.0-beta.2 · 8.48 MiB |
 | 点一下就招手，双击会跳起来 | 点一下不让摸，双击还要装作没吓到 | 先抬眼打量你，再眯着眼走近 |
 
 **Mac 版正在测试。** 饼饼桌宠面向 macOS 11 及以上版本，包含 Apple 芯片和 Intel 两种架构。尚未在 Mac 真机上试装。桌宠仅有本地临时签名，未经 Apple Developer ID 签名和公证，系统可能阻止启动。请遵循系统安全提示，也可以只使用搜狗皮肤。
 
-[Windows 版本与校验值](https://github.com/Minarisaki/galio-sogou-downloads/releases/tag/windows-2026.12.29-2) · [Mac 版本与校验值](https://github.com/Minarisaki/galio-sogou-downloads/releases/tag/bingbing-macos-v1.0.0-beta.1) · [历史版本](https://github.com/Minarisaki/galio-sogou-downloads/releases) · [反馈问题](https://github.com/Minarisaki/galio-sogou-downloads/issues)
+[Windows 版本与校验值](https://github.com/Minarisaki/galio-sogou-downloads/releases/tag/windows-2026.12.29-2) · [Mac 版本与校验值](https://github.com/Minarisaki/galio-sogou-downloads/releases/tag/bingbing-macos-v1.0.0-beta.2) · [历史版本](https://github.com/Minarisaki/galio-sogou-downloads/releases) · [反馈问题](https://github.com/Minarisaki/galio-sogou-downloads/issues)
 
 ## 安装与切换
 
@@ -23,7 +23,13 @@
 2. **只想使用候选框，到这里就可以了。** 想让饼饼也出现在桌面上，把 `饼饼打字机.app` 拖进「应用程序」，再双击打开。
 3. 打开「文本编辑」，切到搜狗，输入 `bingbing`。若候选动画异常，请导入 `备用/饼饼打字机-静态.mssf`。两款皮肤选一款即可。
 
-底栏从左到右可以暂停或恢复跟打、打开键盘设置、导入皮肤、展开菜单。按住猫身拖动，右键或按住 Control 点按可以调整大小、重新对齐或退出。桌宠与皮肤各自运行，切换输入法时小猫仍在桌面上。
+**升级 Beta 2** 时先右键退出旧版，再用新 App 替换原来的饼饼打字机。候选框皮肤与 Beta 1 相同，无需重复安装。
+
+**顶部字数** 显示当天累计估值，预览图中的 ≈520 是示例。点击「饼饼」或第二行数字，填入搜狗「输入统计」里的今日字数，点「校准」。校准后暂时隐藏 ≈，有新按键时从校准值继续估算。
+
+**底栏** 和加里奥、虎虎一样，依次是中英文、全半角、标点、键盘、换肤、菜单。Mac 版前三项显示[搜狗快捷键提示](https://pinyin.sogou.com/mac/update_log.php)，请在输入框按相应快捷键。图标不代表当前输入模式。后三项打开键盘设置、导入桌宠上次选择的皮肤、展开菜单。
+
+按住猫身拖动，右键或按住 Control 点按可以暂停「跟打与字数估算」、调整大小、重新对齐或退出。桌宠与皮肤各自运行，切换输入法时小猫仍在桌面上。
 
 ### Windows · 加里奥和虎虎
 
@@ -84,7 +90,7 @@ Windows 版在搜狗拼音 16.6.0.4777 环境中测试。不同版本、显示�
 
 ## 字数与本机数据
 
-**Mac** 的饼饼根据距上次按键或指针活动的时间切换动作。其他输入法、英文键和快捷键也可能触发跟打，点底栏左侧即可暂停。桌宠不读取键值、输入内容或剪贴板，不统计上屏字数。仅在本机保存面板位置、大小、跟打和皮肤偏好。
+**Mac** 的饼饼根据系统提供的按键总量估算，每 3 次按键约计 1 字。快捷键、英文、退格和其他输入法也可能计入。估算只在桌宠运行且开启跟打时进行，不会自动同步搜狗统计。当日重启继续累计，按本地日期清零。桌宠不读取具体键值、输入内容或剪贴板，仅在本机保存当天汇总、校准状态和界面偏好。
 
 **Windows** 的加里奥和虎虎可以单击顶部字数，打开近七天的打字日记。按住小猫、标题或键盘拖动，松手后记住位置。
 
@@ -98,7 +104,7 @@ Windows 版在搜狗拼音 16.6.0.4777 环境中测试。不同版本、显示�
 <details>
 <summary>校验下载的 ZIP</summary>
 
-在 ZIP 所在文件夹打开终端或 PowerShell，执行对应命令，并与 [Mac 发布说明](https://github.com/Minarisaki/galio-sogou-downloads/releases/tag/bingbing-macos-v1.0.0-beta.1)或 [Windows 发布说明](https://github.com/Minarisaki/galio-sogou-downloads/releases/tag/windows-2026.12.29-2)中的 SHA-256 对照。若不一致，请重新下载。
+在 ZIP 所在文件夹打开终端或 PowerShell，执行对应命令，并与 [Mac 发布说明](https://github.com/Minarisaki/galio-sogou-downloads/releases/tag/bingbing-macos-v1.0.0-beta.2)或 [Windows 发布说明](https://github.com/Minarisaki/galio-sogou-downloads/releases/tag/windows-2026.12.29-2)中的 SHA-256 对照。若不一致，请重新下载。
 
 ```sh
 shasum -a 256 Bingbing-Sogou-macOS.zip
