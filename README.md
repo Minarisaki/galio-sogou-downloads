@@ -2,14 +2,14 @@
 
 选一只陪你打字的小猫。**每个角色单独下载，无需登录 GitHub。** 请先安装 Windows 版搜狗拼音。包内包含对应的皮肤、联动程序和使用说明。
 
-| 加里奥 · 奶糖打字机 | 虎虎 · 蝴蝶结 |
+| 加里奥打字机 | 虎虎打字机 |
 | :---: | :---: |
 | <img src="docs/panel.png" width="162" alt="红领结的银灰虎斑猫加里奥趴在奶糖色键盘前"> | <img src="docs/huhu-panel.png" width="162" alt="戴粉色双蝴蝶结的折耳猫虎虎在杏色键盘上踩奶"> |
-| **[下载加里奥 3.6.4 · Windows ZIP](https://github.com/Minarisaki/galio-sogou-downloads/releases/download/windows-2026.12.29/Galio-Sogou-Windows.zip)** | **[下载虎虎 1.0.0 · Windows ZIP](https://github.com/Minarisaki/galio-sogou-downloads/releases/download/windows-2026.12.29/Huhu-Sogou-Windows.zip)** |
-| 11.00 MiB · 解压后运行 `GalioSetup.exe` | 6.23 MiB · 解压后运行 `HuhuSetup.exe` |
+| **[下载加里奥打字机 3.6.5 · Windows ZIP](https://github.com/Minarisaki/galio-sogou-downloads/releases/download/windows-2026.12.29-2/Galio-Sogou-Windows.zip)** | **[下载虎虎打字机 1.0.1 · Windows ZIP](https://github.com/Minarisaki/galio-sogou-downloads/releases/download/windows-2026.12.29-2/Huhu-Sogou-Windows.zip)** |
+| 10.99 MiB · 解压后运行 `GalioSetup.exe` | 6.23 MiB · 解压后运行 `HuhuSetup.exe` |
 | 点一下就招手，双击会跳起来 | 点一下不让摸，双击还要装作没吓到 |
 
-[本次更新与校验值](https://github.com/Minarisaki/galio-sogou-downloads/releases/tag/windows-2026.12.29) · [历史版本](https://github.com/Minarisaki/galio-sogou-downloads/releases) · [反馈问题](https://github.com/Minarisaki/galio-sogou-downloads/issues)
+[本次更新与校验值](https://github.com/Minarisaki/galio-sogou-downloads/releases/tag/windows-2026.12.29-2) · [历史版本](https://github.com/Minarisaki/galio-sogou-downloads/releases) · [反馈问题](https://github.com/Minarisaki/galio-sogou-downloads/issues)
 
 ## 安装与切换
 
@@ -18,17 +18,17 @@
 3. 按需勾选「登录 Windows 后自动启动」，点击「安装并启动」。如搜狗询问是否应用皮肤，选择应用。
 4. 点进输入框，切到搜狗中文输入，显示搜狗状态栏。推荐横排双行候选框。输入 `jialiao` 或 `huhu`，停留两秒再选字。
 
-**两只都喜欢？** 可以分别安装。切换时先退出当前小猫，再从开始菜单打开「加里奥奶糖打字机」或「虎虎的蝴蝶结」。建议只给常用角色勾选登录启动。安装仅对当前 Windows 用户生效，不更改系统默认输入法。
+**两只都喜欢？** 可以分别安装。切换时先退出当前小猫，再从开始菜单打开「加里奥打字机」或「虎虎打字机」。建议只给常用角色勾选登录启动。安装仅对当前 Windows 用户生效，不更改系统默认输入法。
 
 > 这是配合 Windows 搜狗拼音使用的皮肤和桌宠程序。当前测试环境为搜狗拼音 16.6.0.4777。不同版本、显示缩放或候选排列可能影响对齐。安装器未做商业代码签名，请遵守设备的安全策略。
 
 ## 打字时的小动作
 
-**加里奥** 在你敲字时踩奶，候选框里的飞机耳配着「Galio OK!」。3.6.4 新增了右键点播「垂耳朵」，皮肤仍为配套的 3.6.3。
+**加里奥** 在你敲字时踩奶，候选框里的飞机耳配着「Galio OK!」。右键第一项「飞机耳」可以开关这段动画。
 
 <img src="docs/candidate.gif" width="560" alt="加里奥候选框演示，左侧小猫伸展飞机耳，候选词右侧有翻页箭头">
 
-**虎虎** 戴着粉色蝴蝶结，候选框里会悄悄抬眼张望。看见「I’m Huhu~」时，主面板上的她还在踩奶。
+**虎虎** 戴着粉色蝴蝶结，候选框里会悄悄抬眼张望。右键第一项「才没看」控制这段动画。看见「I’m Huhu~」时，主面板上的她还在踩奶。
 
 <img src="docs/huhu-candidate.gif" width="560" alt="虎虎候选框演示，左侧显示 I’m Huhu~ 气泡和悄悄张望的小猫">
 
@@ -40,7 +40,7 @@
 | 打拼音 | 工作中 | 工作中 |
 | 键鼠空闲 5 分钟 | 垂耳朵 | 悄咪咪，用尾巴遮脸 |
 | 停笔后交替出现 | 想一想、看一看 | 洗脸脸、揣手手 |
-| 候选框专属动画 | 飞机耳 | 谁偷看了 |
+| 候选框专属动画 | 飞机耳 | 才没看 |
 
 右键可以点播九个主面板动作，也可以单独关闭候选框动画。单击顶部字数打开近七天的打字日记。按住小猫、标题或键盘拖动，松手后记住位置。
 
@@ -56,7 +56,7 @@
 
 **如何升级或关闭自启？**
 
-先退出对应角色，再运行该角色的安装器。加里奥支持从此前发布的 3.6.3 升级。取消勾选「登录 Windows 后自动启动」再安装，本次仍会启动，下次登录不再自动启动。
+先退出对应角色，再运行该角色的安装器。加里奥打字机支持从 3.6.3 或 3.6.4 升级，虎虎打字机支持从 1.0.0 升级。原有的搜狗皮肤文件名、字数日记和面板位置会保留。取消勾选「登录 Windows 后自动启动」再安装，本次仍会启动，下次登录不再自动启动。
 
 ## 字数与本机数据
 
@@ -70,7 +70,7 @@
 <details>
 <summary>校验下载的 ZIP</summary>
 
-在 ZIP 所在文件夹打开 PowerShell，执行对应角色的命令，并与[这一版发布说明](https://github.com/Minarisaki/galio-sogou-downloads/releases/tag/windows-2026.12.29)中的 SHA-256 对照。若不一致，请重新下载。
+在 ZIP 所在文件夹打开 PowerShell，执行对应角色的命令，并与[这一版发布说明](https://github.com/Minarisaki/galio-sogou-downloads/releases/tag/windows-2026.12.29-2)中的 SHA-256 对照。若不一致，请重新下载。
 
 ```powershell
 Get-FileHash -Algorithm SHA256 -LiteralPath .\Galio-Sogou-Windows.zip
